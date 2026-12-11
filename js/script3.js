@@ -30,6 +30,11 @@ function updateBode(){
         iTA.style.color = "#0000ff";
         uTA.style.background = "#333";
         uTA.style.color = "#0000ff";
+        img1.style.filter = "invert(27%) sepia(99%) saturate(3000%) hue-rotate(350deg)";
+        img2.style.filter = "invert(27%) sepia(99%) saturate(3000%) hue-rotate(350deg)";
+        img3.style.filter = "invert(27%) sepia(99%) saturate(3000%) hue-rotate(350deg)";
+        img4.style.filter = "invert(27%) sepia(99%) saturate(3000%) hue-rotate(350deg)";
+        img5.style.filter = "invert(27%) sepia(99%) saturate(3000%) hue-rotate(350deg)";
 
     }else{
         // было
@@ -50,6 +55,11 @@ function updateBode(){
         iTA.style.color = "#000";
         uTA.style.background = "#fff";
         uTA.style.color = "#000";
+        img1.style.filter = "brightness(0) invert(1)";
+        img2.style.filter = "brightness(0) invert(1)";
+        img3.style.filter = "brightness(0) invert(1)";
+        img4.style.filter = "brightness(0) invert(1)";
+        img5.style.filter = "brightness(0) invert(1)";
     }
 }
 inputEl.addEventListener("input", ()=>{
