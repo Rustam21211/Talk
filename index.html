@@ -5,39 +5,40 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Binary converter</title>
     <link rel="stylesheet" href="static/styles/styles.css">
-    <link rel="icon" type="image/x-icon" href="ico/qq.ico">
+    <link rel="stylesheet" href="static/styles/button_style.css">
+    <link rel="icon" type="image/x-icon" href="photo/ico/qq.ico">
 </head>
 <body>
-<!--     <div class="Update">
-       <p>Обновление</p>
-    </div>  -->
-    
+    <div class="Update">
+       <p>Обновление V 2.1</p>
+    </div>
+
     <div class="col">
         <input type="checkbox" id="dark-mpde" class="input">
       <label for="dark-mpde" class="label">
         <div class="circle"></div>
       </label>
     </div>
-	
+
     <div class="container">
         <h2>Binary Converter</h2>
-	    
         <textarea id="inputTextArea" placeholder="Enter text or binary" class="inputTextArea"></textarea>
         <textarea id="outputTextArea" readonly class="outputTextArea"></textarea>
-	    
         <div>
-            <button class="qq1" onclick="convertToBinary()">To Binary</button>
-            <button class="qq2" onclick="convertToText()">To Text</button>
-            <button class="qq3" onclick="copyText()">Copy</button>
-            <button class="qq4" onclick="pasteText()">Paste</button>
-            <button class="qq5" onclick="clearText()">Clear</button> 
+            <button class="qq1 public" onclick="convertToBinary()"><img src="button_picnure/10100.png" alt="01001"></button>
+            <button class="qq2 public" onclick="convertToText()"> <img src="button_picnure/ABC.png" alt="ABC"></button>
+            <button class="qq3 public" onclick="copyText()"><img src="button_picnure/COPY.png" alt="COPY"></button>
+            <button class="qq4 public" onclick="pasteText()"><img src="button_picnure/PASTE.png" alt="PASTE"></button>
+            <button class="qq5 public" onclick="clearText()"><img src="button_picnure/DELETE.png" alt="DELETE"></button> 
+
         </div>
 
     </div>
-      
-    <script src="./js/conteiner-1.js"></script>
-	<script src="./js/conteiner-2.js"></script>
-    <script src="./js/script3.js"></script>
+
+    
+    <script src="js/conteiner-1.js"></script>
+    <script src="js/conteiner-2.js"></script>
+    <script src="js/script3.js"></script>
 	
 </body>
 </html>
